@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+catboost
+xgboost
+shap
+lime
+joblib
+openpyxl
+ipython
+notebook
